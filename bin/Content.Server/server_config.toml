@@ -1,0 +1,84 @@
+#space-station-14\Content.Shared\CCVar\CCVars.cs
+#https://github.com/space-wizards/RobustToolbox/blob/master/Robust.Shared/CVars.cs
+
+[net]
+#port = 11125
+tickrate = 30
+upnp = true
+
+[hub]
+advertise = true
+
+[server]
+id = "nerehkta_rp"
+
+[game] #Настройки игры или лобби
+desc = "Привееет, меня зовут Амбабамба, и я вам расскажу что такое безумие... ПОШЛИ НАХУЙ"
+#map = "WhiteMoose" 										#Какая будет карта когда запустят сервер
+hostname = "[RU][LRP][СЕКСА НЕТ] Нерехта Рп 2" 				#Название сервера
+maxplayers = 4096 											#Максимальное кол-во людей на сервере
+lobbyenabled = true 										#Включенное лобби?
+lobbyduration = 30 											#Сколько нужно ждать для нового раунда когда в лобби
+defaultpreset = "secret" 									#Первоначальный режим игры
+disallowlatejoins = false 									#Не может ли игрок заходить когда уже идёт игра?
+maxcharacterslost = 32									    #Максимальное кол-во слотов которое может иметь игрок
+map_memory_depth = 1 										#Сколько раундов будет одна и таже карта
+station_offset = false 										#Будет ли станция смещена с центра карты?
+
+[physics]
+mob_pushing = true #Можно ли толкать предметы? по типу шкафчиков
+
+[auth]
+#mode = 0
+
+[ambience]
+max_sounds = 32
+
+[explosion]
+tiles_per_tick = 75 #Скорость взрыва
+
+[atmos]
+space_wind = true #Смогут ли газы перемещать сущностей
+monstermos_rip_tiles = false #Будет ли при давлении срывать плитки пола?
+
+[vote]
+map_enabled = true
+preset_enabled = true
+restart_required_ratio = 0.5
+timermap = 30
+timerrestart = 60
+timerpreset = 30
+timeralone = 10
+
+[shuttle]
+camera_rotation_locked = true #Может ли игрок вращать камерой?
+emergency_dock_time = 220.0 #Сколько секунд будет пристыковываться шатл
+auto_call_time = 60 #Время в минутах через сколько автоматически вызовится шатл
+auto_call_extension_time = 30 #Время в минутах через сколько автомотически вызовится шатл после отмены шатла
+
+[chat]
+max_message_length = 100000
+
+[afk]
+time = 30.0
+
+[rules]
+time = 0.0
+
+[ghost]
+role_time = 0.0
+
+[infolinks]
+forum = ""
+github = ""
+discord = "https://discord.gg/ESfHV9Zdkc"
+website = ""
+wiki = ""
+patreon = ""
+bug_report = ""
+
+[looc]
+enabled = false
+
+[log]
+enabled = true

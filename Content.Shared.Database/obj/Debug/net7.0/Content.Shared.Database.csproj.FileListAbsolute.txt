@@ -1,0 +1,12 @@
+F:\nerehta_rp_2\Content.Shared.Database\bin\Debug\net7.0\Content.Shared.Database.deps.json
+F:\nerehta_rp_2\Content.Shared.Database\bin\Debug\net7.0\Content.Shared.Database.dll
+F:\nerehta_rp_2\Content.Shared.Database\bin\Debug\net7.0\Content.Shared.Database.pdb
+F:\nerehta_rp_2\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.csproj.AssemblyReference.cache
+F:\nerehta_rp_2\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.GeneratedMSBuildEditorConfig.editorconfig
+F:\nerehta_rp_2\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.AssemblyInfoInputs.cache
+F:\nerehta_rp_2\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.AssemblyInfo.cs
+F:\nerehta_rp_2\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.csproj.CoreCompileInputs.cache
+F:\nerehta_rp_2\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.dll
+F:\nerehta_rp_2\Content.Shared.Database\obj\Debug\net7.0\refint\Content.Shared.Database.dll
+F:\nerehta_rp_2\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.pdb
+F:\nerehta_rp_2\Content.Shared.Database\obj\Debug\net7.0\ref\Content.Shared.Database.dll
