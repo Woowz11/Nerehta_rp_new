@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "KlhuDwbLziK4NlRaZlG0E00XloMQ/veC479RCrGUl/XnoCF3ndgvXejY8yZb6qW1AE8S8861xKIOSU4hM4Qxcg==",
+  "dgSpecHash": "p9j+hLf/9ltNfo7g9kEDEGSP8N7CmmyYo9JOKVTyNX/136//rWphwTBZxK+mqHp13kp5NJNisSWBLS03ruFjmQ==",
   "success": true,
-  "projectFilePath": "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj",
+  "projectFilePath": "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\jetbrains.annotations\\2022.1.0\\jetbrains.annotations.2022.1.0.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\libsodium\\1.0.18.2\\libsodium.1.0.18.2.nupkg.sha512",

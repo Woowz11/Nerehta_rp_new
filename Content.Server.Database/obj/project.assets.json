@@ -1122,14 +1122,14 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\nerehta_rp_2\\Content.Server.Database\\Content.Server.Database.csproj",
+      "projectUniqueName": "F:\\nerehta_rp_new\\Content.Server.Database\\Content.Server.Database.csproj",
       "projectName": "Content.Server.Database",
-      "projectPath": "F:\\nerehta_rp_2\\Content.Server.Database\\Content.Server.Database.csproj",
+      "projectPath": "F:\\nerehta_rp_new\\Content.Server.Database\\Content.Server.Database.csproj",
       "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-      "outputPath": "F:\\nerehta_rp_2\\Content.Server.Database\\obj\\",
+      "outputPath": "F:\\nerehta_rp_new\\Content.Server.Database\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "F:\\nerehta_rp_2\\NuGet.Config",
+        "F:\\nerehta_rp_new\\NuGet.Config",
         "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -1146,8 +1146,8 @@
         "net7.0": {
           "targetAlias": "net7.0",
           "projectReferences": {
-            "F:\\nerehta_rp_2\\Content.Shared.Database\\Content.Shared.Database.csproj": {
-              "projectPath": "F:\\nerehta_rp_2\\Content.Shared.Database\\Content.Shared.Database.csproj"
+            "F:\\nerehta_rp_new\\Content.Shared.Database\\Content.Shared.Database.csproj": {
+              "projectPath": "F:\\nerehta_rp_new\\Content.Shared.Database\\Content.Shared.Database.csproj"
             }
           }
         }

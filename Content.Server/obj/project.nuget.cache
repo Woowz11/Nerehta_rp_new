@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "yjcdrx1A6G0mHrRavWpKgBTzXhmcP8GO7NhHrrqXcSPM5DaeMShtHuBVUX9/250jXZX1WR1d5M09K9SNBsqGMQ==",
+  "dgSpecHash": "pM81xIgOQg49FQ3VoL11KpdZDWyqrBKOW0chYpNfQSsO2oX7i6Ne8sCwqLqCzKODJnWUg48G8R7Ik9kqSbZ+zw==",
   "success": true,
-  "projectFilePath": "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj",
+  "projectFilePath": "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\humanizer.core\\2.2.0\\humanizer.core.2.2.0.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\jetbrains.annotations\\2022.1.0\\jetbrains.annotations.2022.1.0.nupkg.sha512",

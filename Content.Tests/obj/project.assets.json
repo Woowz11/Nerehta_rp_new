@@ -10032,14 +10032,14 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj",
+      "projectUniqueName": "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj",
       "projectName": "Content.Tests",
-      "projectPath": "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj",
+      "projectPath": "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj",
       "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-      "outputPath": "F:\\nerehta_rp_2\\Content.Tests\\obj\\",
+      "outputPath": "F:\\nerehta_rp_new\\Content.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "F:\\nerehta_rp_2\\NuGet.Config",
+        "F:\\nerehta_rp_new\\NuGet.Config",
         "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -10056,29 +10056,29 @@
         "net7.0": {
           "targetAlias": "net7.0",
           "projectReferences": {
-            "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj": {
-              "projectPath": "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj"
+            "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj": {
+              "projectPath": "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj"
             },
-            "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj": {
-              "projectPath": "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj"
+            "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj": {
+              "projectPath": "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj"
             },
-            "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj": {
-              "projectPath": "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj"
+            "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj": {
+              "projectPath": "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj"
             },
-            "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
-              "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
+            "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
+              "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
             },
-            "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
-              "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
+            "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
+              "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
             },
-            "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-              "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+            "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+              "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
             },
-            "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-              "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+            "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+              "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
             },
-            "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
-              "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
+            "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
+              "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
             }
           }
         }

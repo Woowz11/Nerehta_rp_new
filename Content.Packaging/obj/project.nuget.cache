@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Nq43J7sRZpcHWujKhuZZ9WTl7hBm/W7ZWthdn21i9xcWngxXw1WtzNiA7lApd5ZulumdQauHE+jdbrP+v4/IQA==",
+  "dgSpecHash": "rGv3vrDf6Jx53qZzj9XCvHKDPin+jCegrDcFH3p75lhBTPc/8J4rh9xYOLszMWOeqUONudyzsSYIEd3HV/deuQ==",
   "success": true,
-  "projectFilePath": "F:\\nerehta_rp_2\\Content.Packaging\\Content.Packaging.csproj",
+  "projectFilePath": "F:\\nerehta_rp_new\\Content.Packaging\\Content.Packaging.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\libsodium\\1.0.18.2\\libsodium.1.0.18.2.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\linguini.bundle\\0.1.3\\linguini.bundle.0.1.3.nupkg.sha512",

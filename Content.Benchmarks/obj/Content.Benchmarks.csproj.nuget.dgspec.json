@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "F:\\nerehta_rp_2\\Content.Benchmarks\\Content.Benchmarks.csproj": {}
+    "F:\\nerehta_rp_new\\Content.Benchmarks\\Content.Benchmarks.csproj": {}
   },
   "projects": {
-    "F:\\nerehta_rp_2\\Content.Benchmarks\\Content.Benchmarks.csproj": {
+    "F:\\nerehta_rp_new\\Content.Benchmarks\\Content.Benchmarks.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\Content.Benchmarks\\Content.Benchmarks.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\Content.Benchmarks\\Content.Benchmarks.csproj",
         "projectName": "Content.Benchmarks",
-        "projectPath": "F:\\nerehta_rp_2\\Content.Benchmarks\\Content.Benchmarks.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\Content.Benchmarks\\Content.Benchmarks.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\Content.Benchmarks\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\Content.Benchmarks\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -31,35 +31,35 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj"
+              "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.IntegrationTests\\Content.IntegrationTests.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.IntegrationTests\\Content.IntegrationTests.csproj"
+              "F:\\nerehta_rp_new\\Content.IntegrationTests\\Content.IntegrationTests.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.IntegrationTests\\Content.IntegrationTests.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj"
+              "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj"
+              "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj"
+              "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               }
             }
           }
@@ -99,17 +99,17 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj": {
+    "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj",
         "projectName": "Content.Client",
-        "projectPath": "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\Content.Client\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\Content.Client\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -126,20 +126,20 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj"
+              "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               }
             }
           }
@@ -179,17 +179,17 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\Content.IntegrationTests\\Content.IntegrationTests.csproj": {
+    "F:\\nerehta_rp_new\\Content.IntegrationTests\\Content.IntegrationTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\Content.IntegrationTests\\Content.IntegrationTests.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\Content.IntegrationTests\\Content.IntegrationTests.csproj",
         "projectName": "Content.IntegrationTests",
-        "projectPath": "F:\\nerehta_rp_2\\Content.IntegrationTests\\Content.IntegrationTests.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\Content.IntegrationTests\\Content.IntegrationTests.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\Content.IntegrationTests\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\Content.IntegrationTests\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -206,32 +206,32 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj"
+              "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj"
+              "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj"
+              "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj"
+              "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
               }
             }
           }
@@ -279,17 +279,17 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\Content.Packaging\\Content.Packaging.csproj": {
+    "F:\\nerehta_rp_new\\Content.Packaging\\Content.Packaging.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\Content.Packaging\\Content.Packaging.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\Content.Packaging\\Content.Packaging.csproj",
         "projectName": "Content.Packaging",
-        "projectPath": "F:\\nerehta_rp_2\\Content.Packaging\\Content.Packaging.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\Content.Packaging\\Content.Packaging.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\Content.Packaging\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\Content.Packaging\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -306,8 +306,8 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj"
               }
             }
           }
@@ -341,17 +341,17 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\Content.Server.Database\\Content.Server.Database.csproj": {
+    "F:\\nerehta_rp_new\\Content.Server.Database\\Content.Server.Database.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\Content.Server.Database\\Content.Server.Database.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\Content.Server.Database\\Content.Server.Database.csproj",
         "projectName": "Content.Server.Database",
-        "projectPath": "F:\\nerehta_rp_2\\Content.Server.Database\\Content.Server.Database.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\Content.Server.Database\\Content.Server.Database.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\Content.Server.Database\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\Content.Server.Database\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -368,8 +368,8 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\Content.Shared.Database\\Content.Shared.Database.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Shared.Database\\Content.Shared.Database.csproj"
+              "F:\\nerehta_rp_new\\Content.Shared.Database\\Content.Shared.Database.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Shared.Database\\Content.Shared.Database.csproj"
               }
             }
           }
@@ -419,17 +419,17 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj": {
+    "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj",
         "projectName": "Content.Server",
-        "projectPath": "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\Content.Server\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\Content.Server\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -446,26 +446,26 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\Content.Packaging\\Content.Packaging.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Packaging\\Content.Packaging.csproj"
+              "F:\\nerehta_rp_new\\Content.Packaging\\Content.Packaging.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Packaging\\Content.Packaging.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Server.Database\\Content.Server.Database.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Server.Database\\Content.Server.Database.csproj"
+              "F:\\nerehta_rp_new\\Content.Server.Database\\Content.Server.Database.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Server.Database\\Content.Server.Database.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj"
+              "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               }
             }
           }
@@ -501,17 +501,17 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\Content.Shared.Database\\Content.Shared.Database.csproj": {
+    "F:\\nerehta_rp_new\\Content.Shared.Database\\Content.Shared.Database.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\Content.Shared.Database\\Content.Shared.Database.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\Content.Shared.Database\\Content.Shared.Database.csproj",
         "projectName": "Content.Shared.Database",
-        "projectPath": "F:\\nerehta_rp_2\\Content.Shared.Database\\Content.Shared.Database.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\Content.Shared.Database\\Content.Shared.Database.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\Content.Shared.Database\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\Content.Shared.Database\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -559,17 +559,17 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj": {
+    "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj",
         "projectName": "Content.Shared",
-        "projectPath": "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\Content.Shared\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\Content.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -586,17 +586,17 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\Content.Shared.Database\\Content.Shared.Database.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Shared.Database\\Content.Shared.Database.csproj"
+              "F:\\nerehta_rp_new\\Content.Shared.Database\\Content.Shared.Database.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Shared.Database\\Content.Shared.Database.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               }
             }
           }
@@ -632,17 +632,17 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj": {
+    "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj",
         "projectName": "Content.Tests",
-        "projectPath": "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\Content.Tests\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\Content.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -659,29 +659,29 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj"
+              "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Server\\Content.Server.csproj"
+              "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Server\\Content.Server.csproj"
               },
-              "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\Content.Shared\\Content.Shared.csproj"
+              "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\Content.Shared\\Content.Shared.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
               }
             }
           }
@@ -733,18 +733,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj",
         "projectName": "Avalonia.Base",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Avalonia.Base\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Avalonia.Base\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -792,18 +792,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj",
         "projectName": "SpaceWizards.Lidgren.Network",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -851,18 +851,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj": {
       "version": "4.1.1",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj",
         "projectName": "Robust.NetSerializer",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\NetSerializer\\NetSerializer\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\NetSerializer\\NetSerializer\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -910,18 +910,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj",
         "projectName": "OpenToolkit.GraphicsLibraryFramework",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -969,18 +969,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj": {
       "version": "0.89.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj",
         "projectName": "Robust.Benchmarks",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Benchmarks\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Benchmarks\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -997,14 +997,14 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
               }
             }
           }
@@ -1049,18 +1049,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
       "version": "0.89.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj",
         "projectName": "Robust.Client",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1077,29 +1077,29 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Avalonia.Base\\Avalonia.Base.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\OpenToolkit.GraphicsLibraryFramework.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               }
             }
           }
@@ -1200,18 +1200,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj",
         "projectName": "Robust.LoaderApi",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\Robust.LoaderApi.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1259,18 +1259,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj": {
       "version": "0.89.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj",
         "projectName": "Robust.Packaging",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Packaging\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Packaging\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1287,8 +1287,8 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               }
             }
           }
@@ -1317,18 +1317,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
       "version": "0.89.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj",
         "projectName": "Robust.Physics",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1345,8 +1345,8 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               }
             }
           }
@@ -1375,18 +1375,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
       "version": "0.89.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj",
         "projectName": "Robust.Server",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1403,23 +1403,23 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Packaging\\Robust.Packaging.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               }
             }
           }
@@ -1487,18 +1487,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
       "version": "0.89.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj",
         "projectName": "Robust.Shared.Maths",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1548,18 +1548,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj": {
       "version": "0.89.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj",
         "projectName": "Robust.Shared.Scripting",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Scripting\\Robust.Shared.Scripting.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Scripting\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Scripting\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1576,11 +1576,11 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               }
             }
           }
@@ -1628,18 +1628,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
       "version": "0.89.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj",
         "projectName": "Robust.Shared",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1656,17 +1656,17 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\NetSerializer\\NetSerializer\\NetSerializer.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               }
             }
           }
@@ -1754,18 +1754,18 @@
         }
       }
     },
-    "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
+    "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
       "version": "0.89.0",
       "restore": {
-        "projectUniqueName": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj",
+        "projectUniqueName": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj",
         "projectName": "Robust.UnitTesting",
-        "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj",
+        "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj",
         "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-        "outputPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.UnitTesting\\obj\\",
+        "outputPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.UnitTesting\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "F:\\nerehta_rp_2\\RobustToolbox\\NuGet.Config",
-          "F:\\nerehta_rp_2\\NuGet.Config",
+          "F:\\nerehta_rp_new\\RobustToolbox\\NuGet.Config",
+          "F:\\nerehta_rp_new\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1782,23 +1782,23 @@
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Lidgren.Network\\Lidgren.Network.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Physics\\Robust.Physics.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
               },
-              "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-                "projectPath": "F:\\nerehta_rp_2\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+              "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+                "projectPath": "F:\\nerehta_rp_new\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
               }
             }
           }

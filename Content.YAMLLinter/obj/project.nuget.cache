@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "lY3z42KC215PhWjVKWoK4/hZ3glgHplMRuJ4S9rjuThQnI1FawbQPMx7eR7lUyZJ8gsH5UveVnQqtYtZNoHKAw==",
+  "dgSpecHash": "d0RtyZYiPDOo16U9TeHfVo20RnYEvE8Oz3H7rFzy2QSbdD5KyVNMWuVNcHtEtpjJTkqLt8OjN1XwH66xD5SCYw==",
   "success": true,
-  "projectFilePath": "F:\\nerehta_rp_2\\Content.YAMLLinter\\Content.YAMLLinter.csproj",
+  "projectFilePath": "F:\\nerehta_rp_new\\Content.YAMLLinter\\Content.YAMLLinter.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\benchmarkdotnet\\0.12.1\\benchmarkdotnet.0.12.1.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\benchmarkdotnet.annotations\\0.12.1\\benchmarkdotnet.annotations.0.12.1.nupkg.sha512",

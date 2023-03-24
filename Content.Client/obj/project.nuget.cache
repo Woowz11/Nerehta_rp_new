@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "FZQ/jR3m4qNL6/ccjgEy9piXxHgtM63s0p4hkIYSrE1wt2AFwJGUHxYx/7oJu7C2UQ1SRhBj6CxUyD5xuJSAPw==",
+  "dgSpecHash": "e5T9/erzzoFhBuNTqK7Zl8zOBtXwB9i2XGlAgoJldzRsDQxnvTrWjkngT31jlHnjRzuL8BPysI5Dh5Ck+e3Y/w==",
   "success": true,
-  "projectFilePath": "F:\\nerehta_rp_2\\Content.Client\\Content.Client.csproj",
+  "projectFilePath": "F:\\nerehta_rp_new\\Content.Client\\Content.Client.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\discordrichpresence\\1.0.175\\discordrichpresence.1.0.175.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\humanizer.core\\2.2.0\\humanizer.core.2.2.0.nupkg.sha512",

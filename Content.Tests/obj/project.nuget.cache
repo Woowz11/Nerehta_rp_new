@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "hSUIgZKSE7rNCA83IgDlFOXBLqhNE/vpyiO6iFCQsxXH/l9E5qKzwh5FZj9JONWE39N7C0NvmPqLxeReCkJ3sQ==",
+  "dgSpecHash": "JZTRwYWZ/8oJjr9rAmevZ7E1ArqsYVln31Cey5pKbUvBi6rNxy1kjib8kjvokc0vaUdld8YCuv8RcrAEZsO2Vg==",
   "success": true,
-  "projectFilePath": "F:\\nerehta_rp_2\\Content.Tests\\Content.Tests.csproj",
+  "projectFilePath": "F:\\nerehta_rp_new\\Content.Tests\\Content.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\benchmarkdotnet\\0.12.1\\benchmarkdotnet.0.12.1.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\benchmarkdotnet.annotations\\0.12.1\\benchmarkdotnet.annotations.0.12.1.nupkg.sha512",

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "YQ6RsEFVlLHAI3bQqnpdpdjUIdttwwBslXnxVxtjd1aoMyUfO0Ryz3s9tjoVtwROyuOwgK4vyZr/zw3KO9ayOQ==",
+  "dgSpecHash": "SwKuAjzh3KDtVIFwqy0gO1BvkbcJGUiqF/JHmjZyyvjoKWf5az87jDxGWr3tyAotKGjr5WLJ+E80lTsWy7Q3vg==",
   "success": true,
-  "projectFilePath": "F:\\nerehta_rp_2\\Pow3r\\Pow3r.csproj",
+  "projectFilePath": "F:\\nerehta_rp_new\\Pow3r\\Pow3r.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\humanizer.core\\2.2.0\\humanizer.core.2.2.0.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\imgui.net\\1.87.3\\imgui.net.1.87.3.nupkg.sha512",
